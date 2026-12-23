@@ -1,0 +1,54 @@
+* {
+    box-sizing: border-box;
+}
+body {
+    font-family: Arial, sans-serif;
+    background-color: #eef2f7;
+    color: #1f2937;
+    margin: 0;
+    padding: 30px 16px;
+}
+h1, body > p {
+    max-width: 480px;
+    margin-left: auto;
+    margin-right: auto;
+    text-align: center;
+}
+h1 {
+    color: #1e3a8a;
+}
+form {
+    max-width: 480px;
+    margin: 20px auto;
+    padding: 24px;
+    background-color: #ffffff;
+    border-radius: 10px;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+}
+input:not([type="checkbox"]), select {
+    width: 100%;
+    margin-top: 6px;
+    padding: 10px;
+    border: 1px solid #cbd5e1;
+    border-radius: 6px;
+    font-size: 15px;
+}
+input:focus, select:focus {
+    outline: 2px solid #2563eb;
+}
+button {
+    padding: 10px 24px;
+    margin-right: 8px;
+    border: none;
+    border-radius: 6px;
+    font-size: 15px;
+    color: #ffffff;
+    background-color: #2563eb;
+    cursor: pointer;
+}
+button[type="reset"] {
+    background-color: #6b7280;
+}
+button:hover {
+    opacity: 0.85;
+}

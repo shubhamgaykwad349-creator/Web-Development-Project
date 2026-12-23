@@ -1,0 +1,21 @@
+{
+  "name": "Shubham Gaykwad",
+  "rollNumber": "YOUR-ROLL-NUMBER",
+  "course": "B.Tech CSE",
+  "university": "Rungta International Skills University",
+  "about": "I am Shubham Gaykwad, a B.Tech CSE student who enjoys coding and learning new technologies.",
+  "education": [
+    "B.Tech CSE (Pursuing)",
+    "Class 12th",
+    "Class 10th"
+  ],
+  "skills": [
+    "HTML",
+    "Python",
+    "JavaScript"
+  ],
+  "contact": {
+    "email": "shubham.gaykwad349.com",
+    "github": "https://github.com/shubhamgaykwad349"
+  }
+}
